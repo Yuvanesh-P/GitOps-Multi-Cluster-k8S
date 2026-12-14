@@ -1,0 +1,18 @@
+apiVersion: argoproj.io/v1alpha1
+kind: Application
+metadata:
+  name: service-01-prod
+  namespace: argocd
+spec:
+  project: default
+  source:
+    repoURL: https://github.com/Yuvanesh-P/GitOps-Multi-Cluster-k8S.git
+    targetRevision: main
+    path: applications/service-01
+  destination:
+    server: https://10.0.1.17:6443
+    namespace: default
+  syncPolicy:
+    automated:
+      prune: true
+      selfHeal: true
