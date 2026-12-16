@@ -1,0 +1,14 @@
+apiVersion : v1
+kind : Service
+metadata:
+  name : stable-service
+  namespace : canary 
+spec :
+  type : ClusterIP
+  selector : 
+    app : nginx-stable
+  ports :
+    - name : http 
+      port : 80
+      targetPort : 80
+      protocol : TCP
