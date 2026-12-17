@@ -1,0 +1,14 @@
+
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: stable-page
+  namespace: canary
+data:
+  index.html: |
+    <html>
+      <body>
+        <h1>Welcome to STABLE Version</h1>
+        <p>Application Version: 1.27</p>
+      </body>
+    </html>

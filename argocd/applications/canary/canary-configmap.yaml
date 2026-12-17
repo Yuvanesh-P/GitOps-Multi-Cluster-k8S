@@ -1,0 +1,14 @@
+
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: canary-page
+  namespace: canary
+data:
+  index.html: |
+    <html>
+      <body>
+        <h1>Welcome to CANARY Version</h1>
+        <p>Application Version: 1.28</p>
+      </body>
+    </html>
