@@ -21,7 +21,7 @@ spec :
           volumeMounts :
             - name : stable-html
               mountPath : /usr/share/nginx/html
-    volumes :
-      - name : stable-html
-        configMap :
-          name : stable-page
+      volumes :
+        - name : stable-html
+          configMap :
+            name : stable-page
